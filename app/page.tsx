@@ -115,7 +115,7 @@ export default function Home() {
     URL.revokeObjectURL(url);
     setEvents((e) => [...e, "Prepared Python template downloaded"]);
   }
-  const showProfile = false;
+  const showProfile = true;
 
   if (!showLab && showProfile) return <Portfolio />;
   return (
